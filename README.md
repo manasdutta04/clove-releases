@@ -1,0 +1,51 @@
+<p align="center"><img src="logo.png" width="96" alt=""></p>
+<h1 align="center">Clove</h1>
+<p align="center">A calm, private browser for the Mac that blocks ads and trackers from the start.</p>
+
+<p align="center"><a href="https://github.com/manasdutta04/clove-releases/releases/latest"><b>Download the newest version</b></a></p>
+
+> **Early version.** Clove works, but it is young. Keep another browser for exams, banking and other things that must not fail, until you know that everything you need works.
+
+## What you need
+
+A Mac with an Apple chip (M1 or newer) and macOS 13 or later. Clove does not run on Macs with an Intel chip, or on Windows.
+
+## Install
+
+1. Download the file that ends with `.dmg` from the [newest version](https://github.com/manasdutta04/clove-releases/releases/latest) and open it.
+2. Drag Clove into Applications.
+3. Open Clove. macOS says that it cannot check the app. Choose **Done**, not "Move to Trash".
+4. Open **System Settings > Privacy & Security**, scroll down, and choose **Open Anyway** next to the line about Clove.
+5. Confirm once more. From now on Clove opens normally.
+
+Steps 3 and 4 are necessary because Clove is not registered with Apple. Only do this with a copy from this page. Never turn off your Mac's protection for it. If macOS says that Clove is *damaged*, download it again.
+
+macOS may ask for the password of your Mac, so that Clove can keep the key for your saved passwords in the Keychain. Choose **Always Allow**.
+
+## What Clove can do
+
+- Blocks ads and trackers without an extension
+- Tabs at the side or on top, groups, and rooms for different parts of your day
+- Up to four pages in one window
+- A home page that you arrange yourself
+- Saves passwords on your Mac only
+- Private windows, and separate people for everybody who uses the Mac
+- Extensions from the Chrome Web Store
+
+## Good to know
+
+- **Updates:** Clove looks for a new version about once a day and installs it when you quit. After an update macOS may ask again for the Keychain, the camera, the microphone or the screen.
+- **Films:** Netflix and similar services do not play, because their copy protection is not part of Clove.
+- **Passkeys:** they work with a phone or a security key. Touch ID and iCloud Keychain are not available for passkeys.
+- **Dangerous pages:** Clove uses lists of known phishing and malware pages. It does not include Google Safe Browsing. No browser is completely secure.
+- **What Clove connects to** is explained in [PRIVACY.md](PRIVACY.md).
+
+## Help
+
+Something doesn't work? [Open an issue](https://github.com/manasdutta04/clove-releases/issues) and say which version you have (Clove > About Clove). Please never post passwords or private pages. To report a security problem, see [SECURITY.md](SECURITY.md).
+
+## License
+
+Clove is free software under the [GNU General Public License, version 3](LICENSE). It comes without any warranty. The source code of each version is next to its download, in the file that ends with `-source.zip`.
+
+It is built on Chromium, Helium and other free projects: see [THIRD_PARTY.md](THIRD_PARTY.md). The name and the logo of Clove are not covered by the license: see [TRADEMARK.md](TRADEMARK.md).
