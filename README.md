@@ -1,6 +1,4 @@
-<p align="center"><img src="logo.png" width="96" alt=""></p>
-<h1 align="center">Clove</h1>
-<p align="center">A calm, private browser for the Mac that blocks ads and trackers from the start.</p>
+<p align="center"><img src="banner.png" alt="Clove, a calm, private browser for the Mac. It blocks ads and trackers from the start."></p>
 
 <p align="center"><a href="https://github.com/manasdutta04/clove-releases/releases/latest"><b>Download the newest version</b></a></p>
 
