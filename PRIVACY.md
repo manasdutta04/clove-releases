@@ -1,10 +1,10 @@
 # What Clove connects to
 
-Clove has no servers, no account and no telemetry. This page lists every connection
+Clove has no servers, no account of its own and no telemetry. This page lists every connection
 the browser makes by itself. If you find one that is missing here, that is a bug:
 please open an issue.
 
-The list was last compared with the code on 25 December 2026.
+The list was last compared with the code on 26 December 2026.
 
 ## By itself
 
@@ -36,6 +36,26 @@ applies. It also counts how often a file was downloaded.
 With automatic updates off, Clove connects only when you choose "Check now" on the About page. An
 update that was already downloaded is still installed when you quit.
 
+## Sync, only if you turn it on
+
+Sync is off until you turn it on. Then Clove connects to three addresses of Google: `accounts.google.com` for the page
+where you sign in, `oauth2.googleapis.com` for the permission, and `www.googleapis.com` for the files in Google Drive.
+It does so after you changed something and when you come back to Clove. While Clove is open it also asks for the list of your
+locked files, every 20 seconds while you use it and every 2 minutes otherwise, but not while the screen is locked or the Mac sleeps.
+
+- Clove may only use a folder of its own in your Drive. It cannot see your other files.
+- Your data is locked on your computer, with a key that only your sync password opens. Neither Google nor
+  the makers of Clove can read it. If you lose the password and the recovery key, nobody can open it.
+- Google sees that you use Clove, your IP address, how many computers sync, and how large the files are and
+  when they change. Google does not see what is in them, or the names of your computers.
+- Clove sends no cookies with these requests. Signing in to Google for sync happens in a normal tab, so
+  you are then also signed in to Google in that tab, as on any website.
+- When you turn sync off, Clove gives the permission back. You choose if the locked copy is deleted too.
+- Clove keeps up to ten copies from before a change by another computer in your own folder on this computer
+  ("Sync Backups"). They are not locked, like the bookmarks themselves. Copies of passwords are always locked.
+
+What is synced and how it is locked is in [SYNC.md](SYNC.md).
+
 ## When you do something
 
 | What you do | Connects to |
@@ -43,6 +63,7 @@ update that was already downloaded is still installed when you quit.
 | Open a page | That site, and the other sites it loads content from, unless they are blocked |
 | Search | The search engine you chose |
 | Choose "Check now" on the About page | The address for updates, if there is one |
+| Turn on sync, or choose "Sync now" | Google, see above |
 | Install an extension | The Chrome Web Store |
 | Use a passkey from your phone | A relay between the Mac and the phone, run by Apple for iPhones and by Google for Android. What it passes on is encrypted |
 
@@ -52,8 +73,9 @@ anywhere until you press Return.
 ## Passwords
 
 Saved passwords stay on your Mac. They are encrypted, and the key for them is in the Keychain of
-macOS, in the entry "Clove Storage Key". Clove does not send them anywhere, does not check them
-online, and does not copy them to other devices. Make a backup yourself: Passwords > Settings >
+macOS, in the entry "Clove Storage Key". Clove does not check them online. It only sends them anywhere if you
+turn on sync and then also its switch for passwords: then they go to your own Google Drive, locked on your
+computer before, with a key that only your sync password opens. Make a backup yourself: Passwords > Settings >
 Download file. That file is not encrypted, so delete it when you no longer need it.
 
 ## What is off, and why
@@ -74,7 +96,8 @@ Settings > Privacy and security > Protection and connections.
 
 The home page can show pages you visited, bookmarks, downloads, your reading list, a
 note, plans and things to do. All of it comes from your own copy of Clove and stays
-there. It is not synced, and the home page asks no server for anything. The moving
+there. The home page asks no server for anything. If you turn on sync, its look, the note, plans and things to
+do go to your other computers, locked. Pages you visited, downloads and photos never do. The moving
 backgrounds are drawn by your computer. Private windows have a page of their own that
 shows none of this.
 

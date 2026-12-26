@@ -26,12 +26,14 @@ macOS may ask for the password of your Mac, so that Clove can keep the key for y
 - Tabs at the side or on top, groups, and rooms for different parts of your day
 - Up to four pages in one window
 - A home page that you arrange yourself
-- Saves passwords on your Mac only
+- Saves passwords, encrypted on your Mac
+- Sync between your Macs through your own Google Drive, locked with a password that only you know
 - Private windows, and separate people for everybody who uses the Mac
 - Extensions from the Chrome Web Store
 
 ## Good to know
 
+- **Sync** is off until you turn it on in Settings > People. If you forget the sync password and have no recovery file, nobody can open the locked copy. What is on your Mac stays.
 - **Updates:** Clove looks for a new version about once a day and installs it when you quit. After an update macOS may ask again for the Keychain, the camera, the microphone or the screen.
 - **Films:** Netflix and similar services do not play, because their copy protection is not part of Clove.
 - **Passkeys:** they work with a phone or a security key. Touch ID and iCloud Keychain are not available for passkeys.
