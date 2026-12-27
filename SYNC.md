@@ -22,21 +22,22 @@ certificates, and the switches for protection. Somebody who gets at one of your 
   on purpose, so guessing many passwords is expensive.
 - This key opens a second, random key. It locks every file with AES-256-GCM. Each file also belongs to its name, its
   account and a number that only grows, so files cannot be swapped, changed or replaced by old ones without Clove noticing.
-- The password is never saved. The random key is saved on your computer, encrypted with Clove's key in the Keychain.
+- The password is never saved. The random key is saved on your computer, encrypted with Clove's key. On a Mac this key is in the Keychain, on Windows the
+  system protects it for your own Windows account.
 - The recovery key is the random key itself, as text. It also works after you changed the password.
 
 In Drive there is one file with the locked key and one file for each computer. A computer only writes its own file.
 
 ### Passwords
 
-Passwords have their own switch. When you turn sync on, they are included if you leave the tick there, and your Mac asks once if it is you. They need a sync password that is hard to guess. They are in files of
+Passwords have their own switch. When you turn sync on, they are included if you leave the tick there, and your computer asks once if it is you. They need a sync password that is hard to guess. They are in files of
 their own, with a key of their own. A computer without the switch never downloads these files.
 
-- A password counts as deleted only if Clove itself saw you delete it. If it is just missing, for example because the Keychain said no, it comes back.
+- A password counts as deleted only if Clove itself saw you delete it. If it is just missing, for example because the system did not open it, it comes back.
 - If many are missing at once, Clove changes nothing and says so.
 - If two computers have another password for the same account, the one changed later wins. The other one is kept as the previous password of
   that account on the computer that had it.
-- Copies from before a change are encrypted with Clove's key in the Keychain, never readable text.
+- Copies from before a change are encrypted with Clove's key, never readable text.
 - Turning the switch off keeps the passwords on this computer and removes its file from Drive.
 
 ## How changes are joined
@@ -62,13 +63,13 @@ for each field: one computer can rename a bookmark while another one changes its
 - 3 seconds after your last change, and at most every 10 seconds.
 - While you use Clove, every 20 seconds one small request asks whether another computer wrote something. Otherwise every 2 minutes. Files are only
   downloaded if they are new.
-- When you come back to Clove, when the Mac wakes up or is unlocked, and when the network returns.
-- Not at all while the screen is locked or the Mac sleeps. If Google does not answer, Clove waits longer each time, up to an hour.
+- When you come back to Clove, when the computer wakes up or is unlocked, and when the network returns.
+- Not at all while the screen is locked or the computer sleeps. If Google does not answer, Clove waits longer each time, up to an hour.
 
 ## Limits
 
 - Changes arrive after some seconds, not at once: usually in less than half a minute while you use both computers, and in some
-  minutes on one that is on but not used. Nothing is synced while the screen is locked or the Mac sleeps.
+  minutes on one that is on but not used. Nothing is synced while the screen is locked or the computer sleeps.
 - At most 60,000 things or 8 MB.
 - Old deletions are forgotten after half a year. If a computer was away for longer, and was also taken off the list, its bookmarks from that
   time can come back.
