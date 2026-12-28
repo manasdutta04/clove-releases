@@ -50,10 +50,9 @@ locked files, every 20 seconds while you use it and every 2 minutes otherwise, b
   when they change. Google does not see what is in them, or the names of your computers.
 - Clove sends no cookies with these requests. Signing in to Google for sync happens in a normal tab, so
   you are then also signed in to Google in that tab, as on any website.
-- When you turn sync off, you choose if the locked copy is deleted too. On a Mac, Clove then gives the permission back to Google.
-  On Windows it only forgets its access on this computer, so that your other computers keep syncing, and gives the permission back
-  if you also delete the locked copy. You can take it back yourself at any time at
-  [myaccount.google.com/connections](https://myaccount.google.com/connections).
+- When you turn sync off, Clove forgets its access on this computer. Your other computers keep syncing.
+  If you also delete the locked copy, Clove gives the permission back to Google, which ends it for all your computers.
+  You can take it back yourself at any time at [myaccount.google.com/connections](https://myaccount.google.com/connections).
 - Clove keeps up to ten copies from before a change by another computer in your own folder on this computer
   ("Sync Backups"). They are not locked, like the bookmarks themselves. Copies of passwords are always locked.
 
