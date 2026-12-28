@@ -1,6 +1,6 @@
 <p align="center"><img src="banner.png" alt="Clove, a calm, private browser for the Mac. It blocks ads and trackers from the start."></p>
 
-<p align="center"><a href="https://github.com/manasdutta04/clove-releases/releases/latest"><b>Download for Mac</b></a> &nbsp;·&nbsp; <a href="https://github.com/manasdutta04/clove-releases/releases/tag/windows-0.1.4"><b>Download for Windows</b></a></p>
+<p align="center"><a href="https://github.com/manasdutta04/clove-releases/releases/latest"><b>Download for Mac</b></a> &nbsp;·&nbsp; <a href="https://github.com/manasdutta04/clove-releases/releases/tag/windows-0.1.5"><b>Download for Windows</b></a></p>
 
 > **Early version.** Clove works, but it is young. Keep another browser for exams, banking and other things that must not fail, until you know that everything you need works.
 
@@ -23,7 +23,7 @@ macOS may ask for the password of your Mac, so that Clove can keep the key for y
 
 ## Install on Windows
 
-1. Download the file that ends with `.exe` from [Clove for Windows](https://github.com/manasdutta04/clove-releases/releases/tag/windows-0.1.4) and open it. You do not need to be an administrator.
+1. Download the file that ends with `.exe` from [Clove for Windows](https://github.com/manasdutta04/clove-releases/releases/tag/windows-0.1.5) and open it. You do not need to be an administrator.
 2. Windows may show a warning, because the program is new and its maker is not registered with Microsoft. If the file came from this page, choose **More info**, then **Run anyway**.
 
 Leave SmartScreen switched on. It does its job.
