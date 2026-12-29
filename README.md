@@ -1,6 +1,6 @@
 <p align="center"><img src="banner.png" alt="Clove, a calm, private browser for the Mac. It blocks ads and trackers from the start."></p>
 
-<p align="center"><a href="https://github.com/manasdutta04/clove-releases/releases/latest"><b>Download for Mac and Windows</b></a></p>
+<p align="center"><a href="https://github.com/manasdutta04/clove-releases/releases/latest"><b>Download for Mac, Windows and Linux</b></a></p>
 
 > **Early version.** Clove works, but it is young. Keep another browser for exams, banking and other things that must not fail, until you know that everything you need works.
 
@@ -8,6 +8,7 @@
 
 - **Mac:** an Apple chip (M1 or newer) and macOS 13 or later. Clove does not run on Macs with an Intel chip.
 - **Windows:** Windows 10 or 11 with 64 bits, on an Intel or AMD processor. We test on Windows 11.
+- **Linux:** a system with 64 bits, on an Intel or AMD processor. Clove ran in our tests on Debian, Ubuntu, Arch, Fedora and openSUSE.
 
 ## Install on a Mac
 
@@ -28,6 +29,19 @@ macOS may ask for the password of your Mac, so that Clove can keep the key for y
 
 Leave SmartScreen switched on. It does its job.
 
+## Install on Linux
+
+**Debian, Ubuntu and Linux Mint**
+
+1. Download the file that ends with `.deb` from the [newest version](https://github.com/manasdutta04/clove-releases/releases/latest).
+2. Open a terminal in the folder with the file and run `sudo apt install ./Clove-*-linux-x64.deb`.
+
+**Other systems**
+
+1. Install the packages that Clove needs. [The guide](https://manas.exposed/clove/docs/install?as=linux) lists them for Arch, Fedora and openSUSE.
+2. Download the file that ends with `.tar.xz` from the [newest version](https://github.com/manasdutta04/clove-releases/releases/latest).
+3. Open a terminal in the folder with the file and run `tar xf Clove-*-linux-x64.tar.xz`, then `sudo ./clove/install`.
+
 ## What Clove can do
 
 - Blocks ads and trackers without an extension
@@ -35,14 +49,14 @@ Leave SmartScreen switched on. It does its job.
 - Up to four pages in one window
 - A home page that you arrange yourself
 - Saves passwords, encrypted on your computer
-- Sync between your computers, Mac and Windows, through your own Google Drive, locked with a password that only you know
+- Sync between your computers, Mac, Windows and Linux, through your own Google Drive, locked with a password that only you know
 - Private windows, and separate people for everybody who uses the computer
 - Extensions from the Chrome Web Store
 
 ## Good to know
 
 - **Sync** is off until you turn it on in Settings > People. If you forget the sync password and have no recovery file, nobody can open the locked copy. What is on your computer stays.
-- **Updates:** Clove looks for a new version about once a day and installs it when you quit. On a Mac, macOS may ask again after an update for the Keychain, the camera, the microphone or the screen.
+- **Updates:** Clove looks for a new version about once a day and installs it when you quit. On Linux it waits until you click the **Update** button, because your system asks for a password. On a Mac, macOS may ask again after an update for the Keychain, the camera, the microphone or the screen.
 - **Films:** Netflix and similar services do not play, because their copy protection is not part of Clove.
 - **Passkeys:** they work with a phone or a security key. On a Mac, Touch ID and iCloud Keychain are not available for passkeys.
 - **Dangerous pages:** Clove uses lists of known phishing and malware pages. It does not include Google Safe Browsing. No browser is completely secure.
