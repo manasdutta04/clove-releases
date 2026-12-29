@@ -34,7 +34,8 @@ downloaded. With releases on GitHub, that server is GitHub, and
 applies. It also counts how often a file was downloaded.
 
 With automatic updates off, Clove connects only when you choose "Check now" on the About page. An
-update that was already downloaded is still installed when you quit.
+update that was already downloaded is still installed when you quit. On Linux it may wait until you choose it, because it needs
+a password.
 
 ## Sync, only if you turn it on
 
@@ -75,7 +76,7 @@ anywhere until you press Return.
 ## Passwords
 
 Saved passwords stay on your computer. They are encrypted. On a Mac the key for them is in the Keychain of
-macOS, in the entry "Clove Storage Key". On Windows the system protects it for your own Windows account. Clove does not check them online. It only sends them anywhere if you
+macOS, in the entry "Clove Storage Key". On Windows the system protects it for your own Windows account. On Linux it is in the keyring of the desktop, if there is one. Clove does not check them online. It only sends them anywhere if you
 turn on sync and then also its switch for passwords: then they go to your own Google Drive, locked on your
 computer before, with a key that only your sync password opens. Make a backup yourself: Passwords > Settings >
 Download file. That file is not encrypted, so delete it when you no longer need it.
